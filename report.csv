@@ -1,19 +1,4 @@
 Timestamp,Username,IP Address,Failed Attempts,Severityfakeuser,::1,1,LOW
-fakeuser,::1,2,LOW
-fakeuser,::1,3,MEDIUM
-fakeuser,::1,4,MEDIUM
-fakeuser,::1,5,MEDIUM
-fakeuser,::1,6,HIGH
-fakeuser,::1,7,HIGH
-fakeuser,::1,8,HIGH
-fakeuser,::1,9,HIGH
-fakeuser,::1,10,HIGH
-fakeuser,::1,11,HIGH
-fakeuser,::1,12,HIGH
-fakeuser,::1,13,HIGH
-fakeuser,::1,14,HIGH
-fakeuser,::1,15,HIGH
-fakeuser,::1,16,HIGH
 2026-05-27 06:09:34.156619,fakeuser,::1,1,LOW
 2026-05-27 06:09:34.157009,fakeuser,::1,2,LOW
 2026-05-27 06:09:34.157241,fakeuser,::1,3,MEDIUM
